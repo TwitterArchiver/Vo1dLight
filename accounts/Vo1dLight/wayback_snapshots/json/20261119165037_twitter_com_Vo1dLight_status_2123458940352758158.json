@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2123284816204529944",
+    "created_at": "2026-11-19T16:50:37.000Z",
+    "display_text_range": [
+      26,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T17:50:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123458940352758158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1338483456905420801",
+          "start": 0,
+          "username": "CN_Probe"
+        },
+        {
+          "end": 25,
+          "id": "1596556266348113920",
+          "start": 10,
+          "username": "tiantian2413_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123458940352758158",
+    "in_reply_to_user_id": "1338483456905420801",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123284816204529944",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CN_Probe @tiantian2413_1 好羡慕想被这样……😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12120,
+        "height": 1920,
+        "media_key": "13_2123284761917706240",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123284761917706240/img/Bg0xoPPZwaAFWu45.jpg",
+        "public_metrics": {
+          "view_count": 5776
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123284761917706240/pl/Pb2QbwdFMkf5CeKs.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123284761917706240/vid/avc1/720x1280/C_vTM2cIVsCfM-Xh.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123284761917706240/vid/avc1/1080x1920/wtdu6U7mi3ogVqwv.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123284761917706240/vid/avc1/320x568/IaWTGelIJW5jqftX.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123284761917706240/vid/avc1/480x852/tTtSipZzi0kM1zoR.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2123284816204529944",
+        "created_at": "2026-11-19T16:50:37.000Z",
+        "display_text_range": [
+          26,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:50:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123458940352758158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1338483456905420801",
+              "start": 0,
+              "username": "CN_Probe"
+            },
+            {
+              "end": 25,
+              "id": "1596556266348113920",
+              "start": 10,
+              "username": "tiantian2413_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123458940352758158",
+        "in_reply_to_user_id": "1338483456905420801",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123284816204529944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CN_Probe @tiantian2413_1 好羡慕想被这样……😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123284761917706240"
+          ]
+        },
+        "author_id": "1338483456905420801",
+        "conversation_id": "2123284816204529944",
+        "created_at": "2026-11-19T05:18:43.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:18:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123284816204529944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "1596556266348113920",
+              "start": 5,
+              "username": "tiantian2413_1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/It5D1EevLz",
+              "end": 44,
+              "expanded_url": "https://x.com/CN_Probe/status/2123284816204529944/video/1",
+              "media_key": "13_2123284761917706240",
+              "start": 21,
+              "url": "https://t.co/It5D1EevLz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123284816204529944",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123284761917706240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 195,
+          "impression_count": 11226,
+          "like_count": 491,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "壁尻\n🔧:@tiantian2413_1 https://t.co/It5D1EevLz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2123458940352758158",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1795023248",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5853,
+          "following_count": 2057,
+          "like_count": 78444,
+          "listed_count": 24,
+          "media_count": 388,
+          "tweet_count": 5309
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-14T13:58:25.000Z",
+        "description": "kiger&撮影\n📷:Leica Q3 43/Hasselblad 907X 100C/X2D2 /Sigma BF",
+        "id": "1338483456905420801",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2123294943896899954",
+        "name": "Probe",
+        "pinned_tweet_id": "2041491326525677846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1338483456905420801/1750654025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097846523212218368/0dOx0zZ7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11870,
+          "following_count": 829,
+          "like_count": 14451,
+          "listed_count": 55,
+          "media_count": 204,
+          "tweet_count": 1019
+        },
+        "url": "",
+        "username": "CN_Probe",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T17:28:06.000Z",
+        "description": "绳子～拘束道具～kigurumi～半退役h文作者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/tiantian2413",
+                "end": 23,
+                "expanded_url": "http://patreon.com/tiantian2413",
+                "start": 0,
+                "url": "https://t.co/n73UZ917kg"
+              }
+            ]
+          }
+        },
+        "id": "1596556266348113920",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2123287995038286085",
+        "name": "天天",
+        "pinned_tweet_id": "2041482414061723950",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596556266348113920/1721801120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596558427077357568/GjhRUIz7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69938,
+          "following_count": 1031,
+          "like_count": 8181,
+          "listed_count": 210,
+          "media_count": 226,
+          "tweet_count": 4752
+        },
+        "url": "https://t.co/n73UZ917kg",
+        "username": "tiantian2413_1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2120959512966234618",
+    "created_at": "2026-11-18T02:21:14.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:21:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122877764667908293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1720406434955849728",
+          "start": 0,
+          "username": "Karly_Lilia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122877764667908293",
+    "in_reply_to_user_id": "1720406434955849728",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120959512966234618",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Karly_Lilia rip 🕯️"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2120959438349635584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8pXzHXkAAYjAV.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2120959512966234618",
+        "created_at": "2026-11-18T02:21:14.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:21:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122877764667908293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1720406434955849728",
+              "start": 0,
+              "username": "Karly_Lilia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122877764667908293",
+        "in_reply_to_user_id": "1720406434955849728",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120959512966234618",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Karly_Lilia rip 🕯️"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120959438349635584"
+          ]
+        },
+        "author_id": "1720406434955849728",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2120959512966234618",
+        "created_at": "2026-11-12T19:18:48.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:18:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120959512966234618"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 9,
+              "tag": "ZenlessZoneZero"
+            },
+            {
+              "end": 30,
+              "start": 26,
+              "tag": "AOD"
+            },
+            {
+              "end": 40,
+              "start": 31,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 46,
+              "start": 41,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 57,
+              "start": 47,
+              "tag": "NangongYu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wzvszOKelk",
+              "end": 81,
+              "expanded_url": "https://x.com/Karly_Lilia/status/2120959512966234618/photo/1",
+              "media_key": "3_2120959438349635584",
+              "start": 58,
+              "url": "https://t.co/wzvszOKelk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120959512966234618",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120959438349635584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 60,
+          "impression_count": 41343,
+          "like_count": 424,
+          "quote_count": 30,
+          "reply_count": 159,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "是可爱话筒www\n#ZenlessZoneZero #AOD #kigurumi #着ぐるみ #NangongYu https://t.co/wzvszOKelk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r5yuy"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2122877764667908293",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1794967755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5858,
+          "following_count": 2056,
+          "like_count": 78398,
+          "listed_count": 24,
+          "media_count": 388,
+          "tweet_count": 5302
+        },
+        "url": "https://t.co/vjee8r5yuy",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T11:44:01.000Z",
+        "description": "🏳️‍🌈🏳️‍⚧️✨\nA kiger, a cosplayer~\n - QQ group chat: 538354830\nFor my coding account: @Lilia_Chen_exe",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 84,
+                "username": "Lilia_Chen_exe"
+              }
+            ]
+          }
+        },
+        "id": "1720406434955849728",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2121074060700336575",
+        "name": "咔帕噗狸狸亚",
+        "pinned_tweet_id": "1907136205759668322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720406434955849728/1793558838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116965315720380416/TBXKW4Yx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5880,
+          "following_count": 998,
+          "like_count": 14568,
+          "listed_count": 41,
+          "media_count": 861,
+          "tweet_count": 2133
+        },
+        "url": "",
+        "username": "Karly_Lilia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

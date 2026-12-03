@@ -1,0 +1,857 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119735416656150528",
+        "3_2119735427192242177"
+      ],
+      "media_source_tweet_id": [
+        "2119735438537834869",
+        "2119735438537834869"
+      ]
+    },
+    "author_id": "1657466272240611329",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "BanG Dream!",
+          "id": "1004022548147798016",
+          "name": "BanG Dream!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BanG Dream!",
+          "id": "1004022548147798016",
+          "name": "BanG Dream!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2119744823565635647",
+    "created_at": "2026-11-09T10:52:03.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T11:52:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119744823565635647"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 19,
+          "tag": "男娘"
+        },
+        {
+          "end": 26,
+          "start": 23,
+          "tag": "伪娘"
+        },
+        {
+          "end": 32,
+          "start": 27,
+          "tag": "mygo"
+        },
+        {
+          "end": 38,
+          "start": 33,
+          "tag": "长崎素世"
+        },
+        {
+          "end": 50,
+          "start": 40,
+          "tag": "bangdream"
+        },
+        {
+          "end": 56,
+          "start": 51,
+          "tag": "soyo"
+        },
+        {
+          "end": 65,
+          "start": 57,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1611866740774023168",
+          "start": 3,
+          "username": "Mort1s6210721"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/crnuyygk0g",
+          "end": 113,
+          "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+          "media_key": "3_2119735416656150528",
+          "start": 90,
+          "url": "https://t.co/crnuyygk0g"
+        },
+        {
+          "display_url": "pic.x.com/crnuyygk0g",
+          "end": 113,
+          "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+          "media_key": "3_2119735427192242177",
+          "start": 90,
+          "url": "https://t.co/crnuyygk0g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119744823565635647",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119735416656150528"
+      },
+      {
+        "media_key": "3_2119735427192242177"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119735438537834869",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mort1s6210721: ＃男娘 ＃伪娘 ＃mygo #长崎素世\n ＃bangdream ＃soyo ＃cosplay \nsoyo妈妈是16岁花季jk不是离异寡妇呀～ https://t.co/crnuyygk0g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1541,
+        "media_key": "3_2119735416656150528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrQIW-awAA4nWN.jpg",
+        "width": 703
+      },
+      {
+        "height": 1445,
+        "media_key": "3_2119735427192242177",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrQI-OawAENSq-.jpg",
+        "width": 740
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119735416656150528",
+            "3_2119735427192242177"
+          ],
+          "media_source_tweet_id": [
+            "2119735438537834869",
+            "2119735438537834869"
+          ]
+        },
+        "author_id": "1657466272240611329",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2119744823565635647",
+        "created_at": "2026-11-09T10:52:03.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:52:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119744823565635647"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 19,
+              "tag": "男娘"
+            },
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "伪娘"
+            },
+            {
+              "end": 32,
+              "start": 27,
+              "tag": "mygo"
+            },
+            {
+              "end": 38,
+              "start": 33,
+              "tag": "长崎素世"
+            },
+            {
+              "end": 50,
+              "start": 40,
+              "tag": "bangdream"
+            },
+            {
+              "end": 56,
+              "start": 51,
+              "tag": "soyo"
+            },
+            {
+              "end": 65,
+              "start": 57,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1611866740774023168",
+              "start": 3,
+              "username": "Mort1s6210721"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/crnuyygk0g",
+              "end": 113,
+              "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+              "media_key": "3_2119735416656150528",
+              "start": 90,
+              "url": "https://t.co/crnuyygk0g"
+            },
+            {
+              "display_url": "pic.x.com/crnuyygk0g",
+              "end": 113,
+              "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+              "media_key": "3_2119735427192242177",
+              "start": 90,
+              "url": "https://t.co/crnuyygk0g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119744823565635647",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119735416656150528"
+          },
+          {
+            "media_key": "3_2119735427192242177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119735438537834869",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mort1s6210721: ＃男娘 ＃伪娘 ＃mygo #长崎素世\n ＃bangdream ＃soyo ＃cosplay \nsoyo妈妈是16岁花季jk不是离异寡妇呀～ https://t.co/crnuyygk0g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119735416656150528",
+            "3_2119735427192242177"
+          ]
+        },
+        "author_id": "1611866740774023168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2119735438537834869",
+        "created_at": "2026-11-09T10:14:45.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:14:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119735438537834869"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "男娘"
+            },
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "伪娘"
+            },
+            {
+              "end": 13,
+              "start": 8,
+              "tag": "mygo"
+            },
+            {
+              "end": 19,
+              "start": 14,
+              "tag": "长崎素世"
+            },
+            {
+              "end": 31,
+              "start": 21,
+              "tag": "bangdream"
+            },
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "soyo"
+            },
+            {
+              "end": 46,
+              "start": 38,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/crnuyygk0g",
+              "end": 94,
+              "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+              "media_key": "3_2119735416656150528",
+              "start": 71,
+              "url": "https://t.co/crnuyygk0g"
+            },
+            {
+              "display_url": "pic.x.com/crnuyygk0g",
+              "end": 94,
+              "expanded_url": "https://x.com/Mort1s6210721/status/2119735438537834869/photo/1",
+              "media_key": "3_2119735427192242177",
+              "start": 71,
+              "url": "https://t.co/crnuyygk0g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119735438537834869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119735416656150528"
+          },
+          {
+            "media_key": "3_2119735427192242177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 477,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "＃男娘 ＃伪娘 ＃mygo #长崎素世\n ＃bangdream ＃soyo ＃cosplay \nsoyo妈妈是16岁花季jk不是离异寡妇呀～ https://t.co/crnuyygk0g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2119744823565635647",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1793786688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5764,
+          "following_count": 2050,
+          "like_count": 78118,
+          "listed_count": 24,
+          "media_count": 386,
+          "tweet_count": 5240
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-07T23:26:02.000Z",
+        "description": "165/50 | 在世界尽头呼唤爱的野兽 | 若叶睦 白金燐子 朝日六花激推 | fps低手 | 永远16岁jk | 烟 | 完全遵守x规则 | Roselia Ras | 涩涩@Mort1s621 | 请不要发到墙内谢谢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 89,
+                "username": "Mort1s621"
+              }
+            ]
+          }
+        },
+        "id": "1611866740774023168",
+        "is_identity_verified": false,
+        "location": "🚪30备注QQ呀",
+        "most_recent_tweet_id": "2119738463075602635",
+        "name": "瓜神",
+        "pinned_tweet_id": "2067374129662316900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611866740774023168/1786629553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110728572201807872/9rdUV_cN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2500,
+          "following_count": 1074,
+          "like_count": 1167,
+          "listed_count": 12,
+          "media_count": 62,
+          "tweet_count": 457
+        },
+        "url": "",
+        "username": "Mort1s6210721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

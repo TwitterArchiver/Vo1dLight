@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2115428888872722682",
+    "created_at": "2026-10-28T16:54:07.000Z",
+    "display_text_range": [
+      22,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:54:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115487286393807202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1679705888",
+          "start": 0,
+          "username": "deerychs"
+        },
+        {
+          "end": 21,
+          "id": "2055669670741741568",
+          "start": 10,
+          "username": "chunyaneko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115487286393807202",
+    "in_reply_to_user_id": "1679705888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115438092522012987",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@deerychs @chunyaneko 这个amy感觉超可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115438085462978561",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuLuwxacAEmgB8.jpg",
+        "width": 999
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2115428888872722682",
+        "created_at": "2026-10-28T16:54:07.000Z",
+        "display_text_range": [
+          22,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115487286393807202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1679705888",
+              "start": 0,
+              "username": "deerychs"
+            },
+            {
+              "end": 21,
+              "id": "2055669670741741568",
+              "start": 10,
+              "username": "chunyaneko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115487286393807202",
+        "in_reply_to_user_id": "1679705888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115438092522012987",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@deerychs @chunyaneko 这个amy感觉超可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115438085462978561"
+          ]
+        },
+        "author_id": "1679705888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2115428888872722682",
+        "created_at": "2026-10-28T13:38:38.000Z",
+        "display_text_range": [
+          12,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115438092522012987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2055669670741741568",
+              "start": 0,
+              "username": "chunyaneko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rFCOb9HFCC",
+              "end": 102,
+              "expanded_url": "https://x.com/deerychs/status/2115438092522012987/photo/1",
+              "media_key": "3_2115438085462978561",
+              "start": 79,
+              "url": "https://t.co/rFCOb9HFCC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115438092522012987",
+        "in_reply_to_user_id": "2055669670741741568",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115438085462978561"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 259,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115428888872722682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chunyaneko 这张已经绝版无法申请了🥲好像是合作协议已经到期的样子，之前遗憾错过了\n此外上海的交通IC卡也和明日方舟联名过，不过这个好像也绝版了… https://t.co/rFCOb9HFCC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2115487286393807202",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1791707139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5742,
+          "following_count": 2029,
+          "like_count": 77268,
+          "listed_count": 23,
+          "media_count": 381,
+          "tweet_count": 5135
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-18T03:06:19.000Z",
+        "description": "子夏(シカ)🦌 / 中国語・英語・日本語 / 明日方舟・Arknights・アークナイツ🐰（大陸版ドクター ・ ネタバレ有） / バンドリ・BanG Dream! / プリキュア 🎀",
+        "id": "1679705888",
+        "is_identity_verified": false,
+        "location": "龍門",
+        "most_recent_tweet_id": "2115485436760219952",
+        "name": "シカ@低浮上",
+        "pinned_tweet_id": "1236669216545103872",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679705888/1731565350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109639859396829184/PzItD6T0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 377,
+          "like_count": 5200,
+          "listed_count": 5,
+          "media_count": 465,
+          "tweet_count": 5175
+        },
+        "url": "",
+        "username": "deerychs",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T15:20:24.000Z",
+        "description": "22♀157cm🇯🇵/EN️⭕️ゲーム大好きコスプレイヤー/コンパニオン｜HLJアンバサダー｜お仕事連絡先chun7ai@gmail.com\nNEXT売り子▶ゲーダン→3L-18｜Ais→F-25｜冬コミ(予定)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fantia.jp/chun_nai",
+                "end": 23,
+                "expanded_url": "https://fantia.jp/chun_nai",
+                "start": 0,
+                "url": "https://t.co/UNQz3wh5er"
+              }
+            ]
+          }
+        },
+        "id": "2055669670741741568",
+        "is_identity_verified": false,
+        "location": "DO NOT USE MY PICS THANK YOU",
+        "most_recent_tweet_id": "2115472112622473424",
+        "name": "春乃chun_nai",
+        "pinned_tweet_id": "2106532576139833662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055669670741741568/1783165714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088972231686889472/8KlMFsDK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 745,
+          "following_count": 14,
+          "like_count": 638,
+          "listed_count": 3,
+          "media_count": 257,
+          "tweet_count": 2013
+        },
+        "url": "https://t.co/UNQz3wh5er",
+        "username": "chunyaneko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2109325938265817464",
+    "created_at": "2026-10-11T17:07:15.000Z",
+    "display_text_range": [
+      25,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T18:07:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109329998914162921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1909562414162755584",
+          "start": 0,
+          "username": "ThirteenYizuka"
+        },
+        {
+          "end": 24,
+          "id": "3412724687",
+          "start": 16,
+          "username": "BtreeWw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109329998914162921",
+    "in_reply_to_user_id": "1657466272240611329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109329178478944406",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ThirteenYizuka @BtreeWw 包括最近很多人嘲笑陶哲轩那个关于人对AI生成代码和使用药物的那个论点，觉得只是挽尊。但我自己也觉得陶是说的有道理的，很多行业都经不起把很多实验直接往生产端推的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2109325938265817464",
+        "created_at": "2026-10-11T17:07:15.000Z",
+        "display_text_range": [
+          25,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109329998914162921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1909562414162755584",
+              "start": 0,
+              "username": "ThirteenYizuka"
+            },
+            {
+              "end": 24,
+              "id": "3412724687",
+              "start": 16,
+              "username": "BtreeWw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109329998914162921",
+        "in_reply_to_user_id": "1657466272240611329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109329178478944406",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ThirteenYizuka @BtreeWw 包括最近很多人嘲笑陶哲轩那个关于人对AI生成代码和使用药物的那个论点，觉得只是挽尊。但我自己也觉得陶是说的有道理的，很多行业都经不起把很多实验直接往生产端推的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2109325938265817464",
+        "created_at": "2026-10-11T17:04:00.000Z",
+        "display_text_range": [
+          25,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109329178478944406"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1909562414162755584",
+              "start": 0,
+              "username": "ThirteenYizuka"
+            },
+            {
+              "end": 24,
+              "id": "3412724687",
+              "start": 16,
+              "username": "BtreeWw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109329178478944406",
+        "in_reply_to_user_id": "1909562414162755584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109326141320507401",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ThirteenYizuka @BtreeWw 所以这也是我觉得AI for xx会受到阻力的原因，很多行业快速迭代最后失控导致的worst-case比AI行业恐怖太多了，包括比如“快消车”战术导致的刹车事件，以及比如生物制药领域，AI或许可以把药物的设计效率提高一万倍，但只要验证流程没变，并不会对这个行业带来根本性的变革"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2109329998914162921",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1791707139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5685,
+          "following_count": 1985,
+          "like_count": 75988,
+          "listed_count": 23,
+          "media_count": 372,
+          "tweet_count": 5025
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2071876271307390976/kBmsB0-__bigger.jpg",
+          "description": "Memoh",
+          "url": "https://twitter.com/memoh_ai",
+          "user_id": [
+            "2021509446640562176"
+          ]
+        },
+        "created_at": "2025-04-08T11:02:28.000Z",
+        "description": "Student & Developer | 🩵🩷🤍🩷🩵 @JyushitiYizuka\n高性价比的大模型服务 https://t.co/H6HxLqxAqO\ntokenrouter https://t.co/KaC7IcLVAv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 28,
+                "username": "JyushitiYizuka"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tokenflux.dev",
+                "end": 78,
+                "expanded_url": "https://tokenflux.dev",
+                "start": 55,
+                "url": "https://t.co/H6HxLqxAqO"
+              },
+              {
+                "display_url": "discord.gg/kZnhrXQc",
+                "end": 114,
+                "expanded_url": "https://discord.gg/kZnhrXQc",
+                "start": 91,
+                "url": "https://t.co/KaC7IcLVAv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/smartcmd",
+                "end": 23,
+                "expanded_url": "http://github.com/smartcmd",
+                "start": 0,
+                "url": "https://t.co/f9cf7yDTE8"
+              }
+            ]
+          }
+        },
+        "id": "1909562414162755584",
+        "is_identity_verified": false,
+        "location": "クローゼットの中",
+        "most_recent_tweet_id": "2109328865810334049",
+        "name": "芒果刀🥭",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1909562414162755584/1765525005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086871763401756672/iVdJDNFz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3361,
+          "following_count": 351,
+          "like_count": 10929,
+          "listed_count": 13,
+          "media_count": 247,
+          "tweet_count": 2429
+        },
+        "url": "https://t.co/f9cf7yDTE8",
+        "username": "ThirteenYizuka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-08-10T13:45:45.000Z",
+        "description": "Human Native\nSWE @Uber mobile ML/AI platform. Ex: Tesla/Google\n\nHD2D dota2: https://t.co/qNPWKJjNXW\nDota2 AI coach https://t.co/zYG2cZo7Kl",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 17,
+                "username": "Uber"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "reflection.dota2tavern.org",
+                "end": 99,
+                "expanded_url": "http://reflection.dota2tavern.org",
+                "start": 76,
+                "url": "https://t.co/qNPWKJjNXW"
+              },
+              {
+                "display_url": "phylactery.dota2tavern.org",
+                "end": 138,
+                "expanded_url": "http://phylactery.dota2tavern.org",
+                "start": 115,
+                "url": "https://t.co/zYG2cZo7Kl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "phylactery.dota2tavern.org",
+                "end": 23,
+                "expanded_url": "https://phylactery.dota2tavern.org/",
+                "start": 0,
+                "url": "https://t.co/0gK9RjuSDF"
+              }
+            ]
+          }
+        },
+        "id": "3412724687",
+        "is_identity_verified": false,
+        "location": "Amsterdam",
+        "most_recent_tweet_id": "2109327542310048156",
+        "name": "BinaryTree",
+        "pinned_tweet_id": "2108535515456692431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3412724687/1780234524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061078915087581190/T24A1lu9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1379,
+          "following_count": 344,
+          "like_count": 3091,
+          "listed_count": 4,
+          "media_count": 101,
+          "tweet_count": 1517
+        },
+        "url": "https://t.co/0gK9RjuSDF",
+        "username": "BtreeWw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

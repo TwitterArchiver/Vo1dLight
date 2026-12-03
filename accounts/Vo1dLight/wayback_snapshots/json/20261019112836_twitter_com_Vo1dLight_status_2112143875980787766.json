@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2112143873804013664",
+    "created_at": "2026-10-19T11:28:36.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:28:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112143875980787766"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2112143875980787766",
+    "in_reply_to_user_id": "1657466272240611329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112143873804013664",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我知道claude前几天更新了这个功能，但这个文案是我在claude公布这个功能之前就想出来的 👿👿👿"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2112136899506917377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_RUcwa0AEJomP.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2112143873804013664",
+        "created_at": "2026-10-19T11:28:36.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:28:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112143875980787766"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112143875980787766",
+        "in_reply_to_user_id": "1657466272240611329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112143873804013664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我知道claude前几天更新了这个功能，但这个文案是我在claude公布这个功能之前就想出来的 👿👿👿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112136899506917377"
+          ]
+        },
+        "author_id": "1657466272240611329",
+        "conversation_id": "2112143873804013664",
+        "created_at": "2026-10-19T11:28:35.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:28:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112143873804013664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xoa9ekCtmE",
+              "end": 103,
+              "expanded_url": "https://x.com/Vo1dLight/status/2112143873804013664/photo/1",
+              "media_key": "3_2112136899506917377",
+              "start": 80,
+              "url": "https://t.co/Xoa9ekCtmE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112143873804013664",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112136899506917377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉codex也可以加上闲时压缩的功能（cache过期前自动触发一次压缩节省下一次输入的时候的消耗）\n\n以及总感觉codex的compact任务很容易失败 🤔 https://t.co/Xoa9ekCtmE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2112143875980787766",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1791707139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5687,
+          "following_count": 1996,
+          "like_count": 76607,
+          "listed_count": 23,
+          "media_count": 376,
+          "tweet_count": 5051
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

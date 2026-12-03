@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2125923775401414970",
+    "created_at": "2026-11-26T17:20:37.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:20:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126003202407706676"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1815961143376019456",
+          "start": 0,
+          "username": "flancielwbird"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126003202407706676",
+    "in_reply_to_user_id": "1815961143376019456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125930029607784552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flancielwbird 谢谢白鸟老师捏！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2125923775401414970",
+        "created_at": "2026-11-26T17:20:37.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126003202407706676"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1815961143376019456",
+              "start": 0,
+              "username": "flancielwbird"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126003202407706676",
+        "in_reply_to_user_id": "1815961143376019456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125930029607784552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flancielwbird 谢谢白鸟老师捏！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1815961143376019456",
+        "conversation_id": "2125923775401414970",
+        "created_at": "2026-11-26T12:29:51.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:29:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125930029607784552"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1657466272240611329",
+              "start": 0,
+              "username": "Vo1dLight"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125930029607784552",
+        "in_reply_to_user_id": "1657466272240611329",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125923775401414970",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Vo1dLight 漂亮小裙子❤️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2126003202407706676",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1795596094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5851,
+          "following_count": 2068,
+          "like_count": 78894,
+          "listed_count": 24,
+          "media_count": 392,
+          "tweet_count": 5373
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-24T04:04:33.000Z",
+        "description": "- ORIGINAL CHARACTER OUTFIT DESIGN -\nABOUT：感觉至上｜Male｜Born 1996｜Daily Fav\nContact me (EN/CN)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/EvJPwYY",
+                "end": 23,
+                "expanded_url": "https://b23.tv/EvJPwYY",
+                "start": 0,
+                "url": "https://t.co/ScHMONOCBi"
+              }
+            ]
+          }
+        },
+        "id": "1815961143376019456",
+        "is_identity_verified": false,
+        "location": "Lungmen/龍門",
+        "most_recent_tweet_id": "2125991675583680958",
+        "name": "Flanciel-白鸟",
+        "pinned_tweet_id": "2123824278714065105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1815961143376019456/1794717475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121824929629036544/Vhbfip1X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 438,
+          "following_count": 92,
+          "like_count": 864,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 401
+        },
+        "url": "https://t.co/ScHMONOCBi",
+        "username": "flancielwbird",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

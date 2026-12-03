@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2116838421771714593",
+    "created_at": "2026-11-05T16:15:26.000Z",
+    "display_text_range": [
+      17,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T17:15:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118376653957328957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1511574513967722505",
+          "start": 0,
+          "username": "_Genshin_Ganyu_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118376653957328957",
+    "in_reply_to_user_id": "1511574513967722505",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116838421771714593",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@_Genshin_Ganyu_ 好羡慕我也想被这样😭😭😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 640,
+        "media_key": "3_2116838412330360832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCFUg3aYAAEVzL.jpg",
+        "width": 427
+      },
+      {
+        "height": 640,
+        "media_key": "3_2116838412326236160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCFUg2bcAAMKEH.jpg",
+        "width": 427
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2116838421771714593",
+        "created_at": "2026-11-05T16:15:26.000Z",
+        "display_text_range": [
+          17,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:15:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118376653957328957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1511574513967722505",
+              "start": 0,
+              "username": "_Genshin_Ganyu_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118376653957328957",
+        "in_reply_to_user_id": "1511574513967722505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116838421771714593",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@_Genshin_Ganyu_ 好羡慕我也想被这样😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116838412330360832",
+            "3_2116838412326236160"
+          ]
+        },
+        "author_id": "1511574513967722505",
+        "conversation_id": "2116838421771714593",
+        "created_at": "2026-11-01T10:23:03.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116838421771714593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fYxWqfwAPJ",
+              "end": 42,
+              "expanded_url": "https://x.com/_Genshin_Ganyu_/status/2116838421771714593/photo/1",
+              "media_key": "3_2116838412330360832",
+              "start": 19,
+              "url": "https://t.co/fYxWqfwAPJ"
+            },
+            {
+              "display_url": "pic.x.com/fYxWqfwAPJ",
+              "end": 42,
+              "expanded_url": "https://x.com/_Genshin_Ganyu_/status/2116838421771714593/photo/1",
+              "media_key": "3_2116838412326236160",
+              "start": 19,
+              "url": "https://t.co/fYxWqfwAPJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116838421771714593",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116838412330360832"
+          },
+          {
+            "media_key": "3_2116838412326236160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 11917,
+          "like_count": 471,
+          "quote_count": 3,
+          "reply_count": 36,
+          "retweet_count": 21
+        },
+        "reply_settings": "other",
+        "text": "我于近期拍了一些羞耻的内容，它在这里 https://t.co/fYxWqfwAPJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2118376653957328957",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1793786688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5771,
+          "following_count": 2050,
+          "like_count": 77872,
+          "listed_count": 23,
+          "media_count": 385,
+          "tweet_count": 5213
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:20:31.000Z",
+        "description": "可能是历史首个因买不起token而下海之人\n一般业务请发件 i@ganyu.rocks\n特殊业务🚪50/USD8",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ganyu.rocks",
+                "end": 23,
+                "expanded_url": "http://ganyu.rocks",
+                "start": 0,
+                "url": "https://t.co/aXUuApyKHX"
+              }
+            ]
+          }
+        },
+        "id": "1511574513967722505",
+        "is_identity_verified": false,
+        "location": "我於萬物之中",
+        "most_recent_tweet_id": "2118358743499034942",
+        "name": "研究员王小美🥥🐑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511574513967722505/1793883095",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117762432122974208/FTszDWvR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4873,
+          "following_count": 1836,
+          "like_count": 7015,
+          "listed_count": 11,
+          "media_count": 500,
+          "tweet_count": 3388
+        },
+        "url": "https://t.co/aXUuApyKHX",
+        "username": "_Genshin_Ganyu_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

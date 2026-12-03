@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2112839828828299514",
+    "created_at": "2026-10-21T09:34:04.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T10:34:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112839828828299514"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Vo1dLight/stat…",
+          "end": 68,
+          "expanded_url": "https://twitter.com/Vo1dLight/status/2112143873804013664",
+          "start": 45,
+          "url": "https://t.co/DuyInlRYlz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112839828828299514",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112143873804013664",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不过现在订户的cache变成无限了这个建议也没用了，还好我把这个文案发了不然就烂手里了（ https://t.co/DuyInlRYlz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2112136899506917377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_RUcwa0AEJomP.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2112839828828299514",
+        "created_at": "2026-10-21T09:34:04.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112839828828299514"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Vo1dLight/stat…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/Vo1dLight/status/2112143873804013664",
+              "start": 45,
+              "url": "https://t.co/DuyInlRYlz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112839828828299514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112143873804013664",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不过现在订户的cache变成无限了这个建议也没用了，还好我把这个文案发了不然就烂手里了（ https://t.co/DuyInlRYlz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112136899506917377"
+          ]
+        },
+        "author_id": "1657466272240611329",
+        "conversation_id": "2112143873804013664",
+        "created_at": "2026-10-19T11:28:35.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:28:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112143873804013664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xoa9ekCtmE",
+              "end": 103,
+              "expanded_url": "https://x.com/Vo1dLight/status/2112143873804013664/photo/1",
+              "media_key": "3_2112136899506917377",
+              "start": 80,
+              "url": "https://t.co/Xoa9ekCtmE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112143873804013664",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112136899506917377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 3447,
+          "like_count": 203,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "感觉codex也可以加上闲时压缩的功能（cache过期前自动触发一次压缩节省下一次输入的时候的消耗）\n\n以及总感觉codex的compact任务很容易失败 🤔 https://t.co/Xoa9ekCtmE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2112839828828299514",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1791707139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5689,
+          "following_count": 1999,
+          "like_count": 76775,
+          "listed_count": 23,
+          "media_count": 376,
+          "tweet_count": 5065
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1657466272240611329",
+    "conversation_id": "2127803853164953971",
+    "created_at": "2026-12-01T16:35:45.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T17:35:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127803853164953971"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1707785902154817536",
+          "start": 3,
+          "username": "AyakaAteliers"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127803853164953971",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127802860142531006",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AyakaAteliers: 天天当 AI 博主太累了，最近我还莫名其妙感冒了，喉咙难受的不行，昨天晚上还录了好久的键盘，更新这个琴固件的时候还差点把琴更新报废了\n\n卖个萌 ( • ̀ω•́ )✧ 随机掉落一些小裙子，\n\nLizlisa 大蝴蝶结衬衫可爱捏，顺手抓起一只…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2127802850462076929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd5az3bEAETkL9.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1366,
+        "media_key": "3_2127802850474668032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd5az6bMAAG-y5.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657466272240611329",
+        "conversation_id": "2127803853164953971",
+        "created_at": "2026-12-01T16:35:45.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127803853164953971"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1707785902154817536",
+              "start": 3,
+              "username": "AyakaAteliers"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127803853164953971",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127802860142531006",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AyakaAteliers: 天天当 AI 博主太累了，最近我还莫名其妙感冒了，喉咙难受的不行，昨天晚上还录了好久的键盘，更新这个琴固件的时候还差点把琴更新报废了\n\n卖个萌 ( • ̀ω•́ )✧ 随机掉落一些小裙子，\n\nLizlisa 大蝴蝶结衬衫可爱捏，顺手抓起一只…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127802850462076929",
+            "3_2127802850474668032"
+          ]
+        },
+        "author_id": "1707785902154817536",
+        "conversation_id": "2127802860142531006",
+        "created_at": "2026-12-01T16:31:49.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:31:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127802860142531006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eZ5gr4vnba",
+              "end": 151,
+              "expanded_url": "https://x.com/AyakaAteliers/status/2127802860142531006/photo/1",
+              "media_key": "3_2127802850462076929",
+              "start": 128,
+              "url": "https://t.co/eZ5gr4vnba"
+            },
+            {
+              "display_url": "pic.x.com/eZ5gr4vnba",
+              "end": 151,
+              "expanded_url": "https://x.com/AyakaAteliers/status/2127802860142531006/photo/2",
+              "media_key": "3_2127802850474668032",
+              "start": 128,
+              "url": "https://t.co/eZ5gr4vnba"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127802860142531006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127802850462076929"
+          },
+          {
+            "media_key": "3_2127802850474668032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 20,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "天天当 AI 博主太累了，最近我还莫名其妙感冒了，喉咙难受的不行，昨天晚上还录了好久的键盘，更新这个琴固件的时候还差点把琴更新报废了\n\n卖个萌 ( • ̀ω•́ )✧ 随机掉落一些小裙子，\n\nLizlisa 大蝴蝶结衬衫可爱捏，顺手抓起一只 Claude https://t.co/eZ5gr4vnba"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T19:22:20.000Z",
+        "description": "It's too bad she can't live, but then again who does? | alt @Vo1dL1ght",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 60,
+                "username": "Vo1dL1ght"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/vo1dlight",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/vo1dlight",
+                "start": 0,
+                "url": "https://t.co/vjee8r66k6"
+              }
+            ]
+          }
+        },
+        "id": "1657466272240611329",
+        "is_identity_verified": false,
+        "location": "Somewhere in between",
+        "most_recent_tweet_id": "2127803853164953971",
+        "name": "空光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657466272240611329/1795596094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004893014481846272/HOyLl2qQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5940,
+          "following_count": 2083,
+          "like_count": 79273,
+          "listed_count": 24,
+          "media_count": 395,
+          "tweet_count": 5463
+        },
+        "url": "https://t.co/vjee8r66k6",
+        "username": "Vo1dLight",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T15:54:32.000Z",
+        "description": "Build interesting softwares | AI Agent | Music Lover | Share my opinion",
+        "id": "1707785902154817536",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2127803742556930208",
+        "name": "Ayaka Atelier",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707785902154817536/1786496139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117320093420195841/Kmqz1riQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 238,
+          "like_count": 4504,
+          "listed_count": 5,
+          "media_count": 85,
+          "tweet_count": 1681
+        },
+        "url": "",
+        "username": "AyakaAteliers",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
